@@ -1,0 +1,1 @@
+import{g as a,S as s,C as e,G as g}from"./ink-button-D82X6k-w.js";a.registerPlugin(s,e,g);for(const[r,t]of[["dad","0.625,0.05,0,1"],["reveal","0.16,1,0.3,1"],["melt","0.3,0.2,0.35,1"]])e.get(r)||e.create(r,t);

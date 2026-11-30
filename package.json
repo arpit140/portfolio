@@ -1,0 +1,11 @@
+{
+  "name": "dad-portfolio-clone",
+  "version": "1.0.0",
+  "description": "Exact clone of https://d-a-d.gr/en/ running locally on localhost",
+  "scripts": {
+    "start": "python3 server.py 8080",
+    "serve": "python3 server.py 8080"
+  },
+  "author": "Antigravity",
+  "license": "ISC"
+}
