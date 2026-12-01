@@ -128,7 +128,7 @@ Disallow: /
 
 # END Cloudflare Managed Content
 
-# Text and data mining for AI training reserved (Directive 2019/790 Art. 4(3)); see /oroi-chrisis/
+# Text and data mining for AI training reserved; see /terms-conditions/
 User-agent: GPTBot
 Disallow: /
 
@@ -142,11 +142,7 @@ User-agent: Google-Extended
 Disallow: /
 
 
-# START YOAST BLOCK
-# ---------------------------
 User-agent: *
 Disallow:
 
-Sitemap: https://d-a-d.gr/sitemap_index.xml
-# ---------------------------
-# END YOAST BLOCK
+Sitemap: /sitemap_index.xml
